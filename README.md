@@ -7,7 +7,7 @@
 **Know your real cost per mile before you say yes to a load.**
 A freight-decision app for owner-operators, built in Dallas–Fort Worth and in iOS beta.
 
-[Website](https://truelane-three.vercel.app) · [Book a call](https://calendly.com/cm145571/new-meeting) · [Watch it work](#watch-it-work) · [The dispatcher desk](https://github.com/christopher-mcdaniel/TrueLane-Dispatch-Desk) · [Contact](#contact)
+[Website](https://usetruelane.com/app) · [Book a call](https://calendly.com/truelane) · [Watch it work](#watch-it-work) · [The dispatcher desk](https://github.com/christopher-mcdaniel/TrueLane-Dispatch-Desk) · [Contact](#contact)
 
 </div>
 
@@ -41,9 +41,9 @@ Short clips of the real app. Click a still to play the video.
 
 | | | |
 | --- | --- | --- |
-| [![The deadhead flip](assets/clips/web-hero.jpg)](https://truelane-three.vercel.app/media/web-hero.mp4)<br>**The deadhead flip** | [![Calculate](assets/clips/web-calculate.jpg)](https://truelane-three.vercel.app/media/web-calculate.mp4)<br>**An offer in, a verdict out** | [![Your costs](assets/clips/web-costs.jpg)](https://truelane-three.vercel.app/media/web-costs.mp4)<br>**Set your truck's costs** |
-| [![Rate confirmations](assets/clips/web-rate-con.jpg)](https://truelane-three.vercel.app/media/web-rate-con.mp4)<br>**A rate confirmation, read** | [![The trip](assets/clips/web-trip.jpg)](https://truelane-three.vercel.app/media/web-trip.mp4)<br>**Running the trip** | [![Invoice](assets/clips/web-invoice.jpg)](https://truelane-three.vercel.app/media/web-invoice.mp4)<br>**Trip to invoice** |
-| [![Scorecard](assets/clips/web-scorecard.jpg)](https://truelane-three.vercel.app/media/web-scorecard.mp4)<br>**Scorecards and analytics** | [![Taxes and records](assets/clips/web-taxes.jpg)](https://truelane-three.vercel.app/media/web-taxes.mp4)<br>**Taxes and records** | |
+| [![The deadhead flip](assets/clips/web-hero.jpg)](https://usetruelane.com/media/web-hero.mp4)<br>**The deadhead flip** | [![Calculate](assets/clips/web-calculate.jpg)](https://usetruelane.com/media/web-calculate.mp4)<br>**An offer in, a verdict out** | [![Your costs](assets/clips/web-costs.jpg)](https://usetruelane.com/media/web-costs.mp4)<br>**Set your truck's costs** |
+| [![Rate confirmations](assets/clips/web-rate-con.jpg)](https://usetruelane.com/media/web-rate-con.mp4)<br>**A rate confirmation, read** | [![The trip](assets/clips/web-trip.jpg)](https://usetruelane.com/media/web-trip.mp4)<br>**Running the trip** | [![Invoice](assets/clips/web-invoice.jpg)](https://usetruelane.com/media/web-invoice.mp4)<br>**Trip to invoice** |
+| [![Scorecard](assets/clips/web-scorecard.jpg)](https://usetruelane.com/media/web-scorecard.mp4)<br>**Scorecards and analytics** | [![Taxes and records](assets/clips/web-taxes.jpg)](https://usetruelane.com/media/web-taxes.mp4)<br>**Taxes and records** | |
 
 ## How it is built
 
@@ -62,7 +62,7 @@ In beta on iOS (TestFlight), for owner-operators in the US. The same engine powe
 
 **Christopher McDaniel** · Founder, Dallas–Fort Worth
 Building mobile apps, web products and automations for freight and field businesses.
-[LinkedIn](https://www.linkedin.com/in/build-with-chris) · [truelane-three.vercel.app](https://truelane-three.vercel.app) · c.mcdaniel.tx@outlook.com
+[LinkedIn](https://www.linkedin.com/in/build-with-chris) · [usetruelane.com](https://usetruelane.com) · c.mcdaniel.tx@outlook.com
 
 ---
 
