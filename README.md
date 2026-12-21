@@ -34,6 +34,7 @@ TrueLane answers it in seconds, from the driver's own costs, and keeps working w
 | **Scorecards and analytics** | A scorecard for each trip and an analytics view across all of them. |
 | **Taxes and records** | The year's totals, a loads CSV export and an audit bundle. |
 | **Works offline** | The trip screen keeps working in airplane mode and syncs when the signal returns. |
+| **On an iPad too** | The same app, on a bigger screen in the cab. |
 
 ## Watch it work
 
